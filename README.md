@@ -7,7 +7,7 @@ Note that all updated documentation for 2027 WPILib changes, new features, etc. 
 > [!IMPORTANT]
 > Software posted here is Alpha/Beta software, and is not compatible with the Control Hub or roboRIO.
 
-[Systemcore Specification PDF](https://downloads.limelightvision.io/documents/systemcore_specifications_june15_2025_alpha.pdf)
+[Systemcore Datasheet PDF](https://downloads.limelightvision.io/documents/systemcore_datasheet.pdf)
 
 [Systemcore Cables PDF](https://downloads.limelightvision.io/documents/systemcore_motioncore_cable_specifications.pdf)
 
